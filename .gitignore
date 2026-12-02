@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Arduino build output
+build/
+*.hex
+*.elf
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
